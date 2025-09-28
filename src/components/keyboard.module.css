@@ -1,0 +1,14 @@
+.btn{
+    background-color: plum;
+    border:2px solid purple;
+    transition: .5s;
+}
+.btn:hover{
+background-color: blueviolet;
+transform: scale(110%);
+border-radius: 10px;
+color: wheat;
+}
+.btn:active{
+    transform: scale(95%);
+}
