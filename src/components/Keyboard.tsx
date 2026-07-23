@@ -31,7 +31,7 @@ const KEYS = [
 
 type KeyboardProps = {
   activeLetter: string[];
-  disabled: boolean
+  disabled: boolean;
   inactiveLetters: string[];
   addGuessedLetter: (letter: string) => void;
 };
@@ -53,6 +53,7 @@ export function Keyboard({
         gridTemplateColumns: "repeat(auto-fit, minmax(70px, 1fr))",
         gap: ".5rem",
       }}
+      className={styles.container}
     >
       {KEYS.map((key) => {
         const isActive = activeLetter.includes(key);
@@ -60,9 +61,8 @@ export function Keyboard({
         return (
           <button
             onClick={() => addGuessedLetter(key)}
-            className={`$(styles.btn), $(isActive ? styles.active : "")
-           $(isInactive ? styles.inactive : "")`}
-           disabled={isInactive || isActive || disabled}
+            className={styles.btn}
+            disabled={isInactive || isActive || disabled}
             key={key}
           >
             {key}

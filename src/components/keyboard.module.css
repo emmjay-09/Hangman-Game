@@ -2,13 +2,19 @@
     background-color: plum;
     border:2px solid purple;
     transition: .5s;
+    padding: 5px;
+}
+.container{
+   padding: 10px;
 }
 .btn:hover{
 background-color: blueviolet;
 transform: scale(110%);
 border-radius: 10px;
-color: wheat;
 }
 .btn:active{
+    border-radius: 10px;
+    background-color: blueviolet;
     transform: scale(95%);
-}
+
+} 

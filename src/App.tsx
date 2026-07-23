@@ -1,3 +1,4 @@
+import styles from "./components/animation.module.css"
 import { useCallback, useEffect, useState } from "react";
 import words from "./wordList.json";
 import hints from "./Hints.json";
@@ -18,10 +19,6 @@ function App() {
   const currentIndex = words.indexOf(currentWord);
 
   const currentHint = hints[currentIndex];
-
-  console.log(currentWord);
-  console.log(currentIndex);
-  console.log(currentHint);
 
   const [guessedLetters, setGuessedLetters] = useState<string[]>([]);
 
@@ -71,6 +68,8 @@ function App() {
   //     };
   // }[]}
 
+
+
   return (
     <div
       style={{
@@ -80,16 +79,15 @@ function App() {
         gap: "2rem",
         margin: "0 auto",
         alignItems: "center",
+        backgroundColor: "#f0f8ff",
+        position: "relative"
       }}
     >
+      
       <div
-        style={{
-          fontSize: "2rem",
-          textAlign: "center",
-          color: "purple",
-        }}
+       className={styles.anim}
       >
-        {isWinner && "Winner! - Refresh to try again"}
+        {isWinner &&  "Winner! - Refresh to try again"}
         {isLoser && "You lost - Try again"}
       </div>
       <WordHints

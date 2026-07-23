@@ -27,6 +27,8 @@ export function HangmanWord({
               width: "30px",
               paddingBottom: "0",
               marginTop: "0",
+              textAlign:"center",
+              marginLeft:"10px"
             }}
             key={index}
           >
